@@ -12,6 +12,7 @@ class MyApp extends StatelessWidget {
   }
 }
 
+
 class AddEmployeeScreen extends StatelessWidget {
   const AddEmployeeScreen({super.key});
 
@@ -71,6 +72,7 @@ class AddEmployeeScreen extends StatelessWidget {
                           'Name: $name\n'
                           'Age: $age\n'
                           'Salary: $salary')),
+
                     );
                   },
                   child: const Text('Add Employee'),
